@@ -4,6 +4,25 @@ A fast, gamepad- and touchscreen-ready boot launcher for **Raspberry Pi 4 (X11 D
 
 Switch cleanly between **RetroPie**, **PPSSPP**, **Cloud Gaming** (Boosteroid, Xbox Cloud, GeForce NOW), **PC Streaming** (Moonlight, Steam Link), and **Raspberry Pi OS Desktop** from a single console interface.
 
+---
+
+Follow the complete Raspberry Pi Zero W Retro Game Console project:
+
+- 📺 **Part 1 – Hybrid Raspberry Pi 4 Retro Gaming Console:** [Pi 4 Retro Gaming Console](https://youtu.be/Y1UqzVt5Uwc)
+- 📺 **Part 2 – Gaming Launcher for Raspberry Pi 4:** [Gaming Launcher](XXXXXXXXXX)
+  
+---
+
+### **PCB Design & Manufacturing**
+
+If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com/?from=MakerIO).
+
+Their professional engineers can turn your schematic into manufacturing-ready PCB files in as little as 3 working days. You can then use the completed PCB files to directly place an order for PCB fabrication or PCBA on JLCPCB.
+
+If you'd like to give this service a try, why not claim a \$90 Layout Service coupon first: [Claim your \$90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
+
+---
+
 ## Features
 
 - **60 FPS Carousel UI:** Smooth sliding cards, pulsing glow, dynamic background colors, and custom PNG icons.
