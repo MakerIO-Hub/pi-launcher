@@ -9,7 +9,7 @@ Switch cleanly between **RetroPie**, **PPSSPP**, **Cloud Gaming** (Boosteroid, X
 
 - 📺 **Part 1 – Watch the full video: [I Built a Hybrid Raspberry Pi 4 Retro Gaming Console! (Handheld + TV!)
 ](https://youtu.be/Y1UqzVt5Uwc)
-- 📺 **Part 2 – Watch the full video: [ Gaming Launcher for Raspberry Pi 4 Gaming Console!](XXXXXXXXXX)
+- 📺 **Part 2 – Watch the full video: [ Gaming Launcher for Raspberry Pi 4 Gaming Console!](https://youtu.be/kQhRaIKeTs0)
   
 ---
 
