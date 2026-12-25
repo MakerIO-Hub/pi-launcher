@@ -4,12 +4,12 @@ A fast, gamepad- and touchscreen-ready boot launcher for **Raspberry Pi 4 (X11 D
 
 Switch cleanly between **RetroPie**, **PPSSPP**, **Cloud Gaming** (Boosteroid, Xbox Cloud, GeForce NOW), **PC Streaming** (Moonlight, Steam Link), and **Raspberry Pi OS Desktop** from a single console interface.
 
----
+## Follow the complete Raspberry Pi 4 Retro Game Console project:
 
-Follow the complete Raspberry Pi Zero W Retro Game Console project:
 
-- 📺 **Part 1 – Hybrid Raspberry Pi 4 Retro Gaming Console:** [Pi 4 Retro Gaming Console](https://youtu.be/Y1UqzVt5Uwc)
-- 📺 **Part 2 – Gaming Launcher for Raspberry Pi 4:** [Gaming Launcher](XXXXXXXXXX)
+- 📺 **Part 1 – Watch the full video: [I Built a Hybrid Raspberry Pi 4 Retro Gaming Console! (Handheld + TV!)
+](https://youtu.be/Y1UqzVt5Uwc)
+- 📺 **Part 2 – Watch the full video: [ Gaming Launcher for Raspberry Pi 4 Gaming Console!](XXXXXXXXXX)
   
 ---
 
